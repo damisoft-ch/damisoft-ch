@@ -1,7 +1,22 @@
 
 <div align="center">
 
-<img src="https://damisoft.ch/wp-content/uploads/2026/12/damisoft-ch-logo-techfont-transparent-original-2027-schwarz.png" alt="Damisoft Groupe Logo" width="80%">
+<p align="center">
+  <a href="https://damisoft.ch">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://damisoft.ch/wp-content/uploads/2026/09/damisoft-ch-logo-techfont-transparent-original-2027-new.png">
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://damisoft.ch/wp-content/uploads/2026/12/damisoft-ch-logo-techfont-transparent-original-2027-schwarz.png">
+      <img
+        src="https://damisoft.ch/wp-content/uploads/2026/12/damisoft-ch-logo-techfont-transparent-original-2027-schwarz.png"
+        alt="Damisoft Groupe – Official Logo"
+        width="80%">
+    </picture>
+  </a>
+</p>
 
 # DAMISOFT GROUPE
 
