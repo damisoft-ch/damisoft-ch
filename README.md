@@ -1,6 +1,4 @@
-
 <div align="center">
-
 <p align="center">
   <a href="https://damisoft.ch">
     <picture>
@@ -17,9 +15,7 @@
     </picture>
   </a>
 </p>
-
 # DAMISOFT GROUPE
-
 ### Building the Future with Open Source, Linux & AI
 
 **Swiss-founded Non-Profit Initiative · Since 1999**
