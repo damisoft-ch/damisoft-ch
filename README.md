@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://damisoft.ch/wp-content/uploads/2021/02/damisoft-logo-2021.png" width="150" alt="Damisoft Groupe Logo">
+<img src="https://damisoft.ch/wp-content/uploads/2026/12/damisoft-ch-logo-techfont-transparent-original-2027-schwarz.png" alt="Damisoft Groupe Logo">
 
 # DAMISOFT GROUPE
 
