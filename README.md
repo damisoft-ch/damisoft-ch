@@ -209,7 +209,7 @@ Swiss Roots · Global Vision · Since 1999
 
 Independent · Non-Profit · Technology Enthusiasts
 
-© 1999–2026 Damisoft Groupe
+© 1999–2027 Damisoft Groupe
 
 [www.damisoft.ch](https://damisoft.ch)
 
